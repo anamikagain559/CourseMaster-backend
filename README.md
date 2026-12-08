@@ -1,10 +1,10 @@
-<<<<<<< HEAD
+
 # CourseMaster - Backend API
 
 
 ## Project Name & Description
 
-<<<<<<< HEAD
+
 **CourseMaster Backend** provides a comprehensive RESTful API for managing an E-learning platform. It handles authentication, course management, enrollments, assignments, quizzes, and administrative operations. The backend is built with Node.js and Express.js, using MongoDB for data storage and JWT for authentication.
 
 ## Technology Stack
