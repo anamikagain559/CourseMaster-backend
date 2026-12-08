@@ -1,20 +1,6 @@
 <<<<<<< HEAD
 # CourseMaster - Backend API
 
-A RESTful API for the CourseMaster E-learning platform built with Node.js, Express, and MongoDB.
-
-Video Link: https://drive.google.com/file/d/1vjMrBxr0-7xqjxMX2EBEBw30D_av1pOu/view
-=======
-# CourseMaster - Frontend
-Live Link: https://course-master4981.netlify.app/
-
-Video link: https://drive.google.com/file/d/1vjMrBxr0-7xqjxMX2EBEBw30D_av1pOu/view
-
-A modern E-learning platform frontend built with React, Redux Toolkit, and Tailwind CSS.
->>>>>>> fae31a214b087b45d0fdeeda1ad5db374762d76a
-
-Admin email: admin@coursemaster.com
-Pass: admin123
 
 ## Project Name & Description
 
